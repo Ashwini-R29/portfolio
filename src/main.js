@@ -766,25 +766,40 @@ components.
 
         <div class="contact-form">
 
-            <form>
+            <form action="https://formsubmit.co/ashwiniashwir@gmail.com" method="POST">
 
-                <input
-                    type="text"
-                    placeholder="Your Name">
+    <input
+        type="text"
+        name="name"
+        placeholder="Your Name"
+        required>
 
-                <input
-                    type="email"
-                    placeholder="Your Email">
+    <input
+        type="email"
+        name="email"
+        placeholder="Your Email"
+        required>
 
-                <textarea
-                    rows="6"
-                    placeholder="Your Message"></textarea>
+    <textarea
+        name="message"
+        rows="6"
+        placeholder="Your Message"
+        required></textarea>
 
-                <button type="submit">
-                    Send Message
-                </button>
+    <!-- Disable Captcha -->
+    <input type="hidden" name="_captcha" value="false">
 
-            </form>
+    <!-- Subject -->
+    <input type="hidden" name="_subject" value="New Portfolio Contact Message">
+
+    <!-- Redirect after submit -->
+    <input type="hidden" name="_next" value="https://your-vercel-link.vercel.app">
+
+    <button type="submit">
+        Send Message
+    </button>
+
+</form>
 
         </div>
 
