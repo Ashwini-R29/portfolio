@@ -793,7 +793,7 @@ components.
     <input type="hidden" name="_subject" value="New Portfolio Contact Message">
 
     <!-- Redirect after submit -->
-    <input type="hidden" name="_next" value="https://your-vercel-link.vercel.app">
+    <input type="hidden" name="_next" value="https://portfolio-phi-steel-q0cem4tv2d.vercel.app/">
 
     <button type="submit">
         Send Message
